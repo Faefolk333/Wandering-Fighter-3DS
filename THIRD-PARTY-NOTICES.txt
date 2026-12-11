@@ -1,0 +1,78 @@
+Wandering Fighter 3DS distribution preparation
+
+OWN CODE
+MIT applies to our own source/converter/website software only. LICENSE-SCOPE.txt
+describes exclusions. Game branding/screenshot permissions still need review.
+
+NEBULAFD
+Upstream: https://github.com/AITYunivers/NebulaFD
+Tested commit: c011feb0cb77187c17b1fd0d33d275edb083f7a6
+No license file was identified in the tested local Git tree. Its source and
+compiled DLLs are NOT bundled in the public source/converter payload. Users
+obtain it from upstream via the automatic private setup. This remains a dependency and
+permission review item, not a declaration that all uses are authorized.
+The original EXE is parsed as data; it is never launched.
+
+3DS BUILD AND PACKAGING
+devkitPro/devkitARM/libctru/zlib and Project_CTR/makerom/ctrtool are separate
+dependencies, not bundled by this prototype. Their licenses and corresponding
+source obligations remain with their distributions. No Nintendo SDK, firmware
+or private signing key is supplied. The chosen title ID is provisional private
+test ID 000400000f7a5100, not a globally reserved public ID.
+
+BANNER TOOLS
+The flat packed banner is derived from the supplied WF banner.png. Rebuilding
+it uses bannertool obtained separately. The current banner uses its standard PNG
+image template; no custom Blender/pycgfx model or texture shader is used.
+The original 400x222 image is uniformly scaled, without crop or oval mask.
+There is no authored animation; the banner includes a short silent CWAV.
+
+MUSIC
+FluidSynth2.6.1 (LGPL2.1) and GeneralUserGS2.0.3 (author's separate license)
+are not bundled. The SoundFont author documents provenance caveats; do not
+treat generated music as newly MIT-licensed. Original MIDI compositions remain
+game material. No Microsoft gm.dls or Windows fonts are redistributed.
+
+WINDOWS CONVERTER RUNTIME
+The standalone converter includes CPython3.12, Pillow, NumPy, zstandard and their required
+runtime components. The release packaging helper retains installed license
+notices from those distributions. PyInstaller6.22.3 is a build tool, under its
+GPL license with bootloader exception. It is not a license for game data.
+
+No remote publication or account changes are performed by the builder.
+
+SSL RUNTIME SUPPORT
+The CPython runtime used for this executable has an SSL context modification
+which loads a companion PEM trust-policy file (codex-rejected-cas.pem). That
+file is retained unchanged in the frozen runtime. HTTPS certificate and
+hostname verification remain enabled.
+
+AUTOMATIC PRIVATE DOWNLOADS
+Exact upstream URLs, versions and hashes are pinned in dependencies.lock.json.
+Dependency binaries, the SoundFont and NebulaFD are not embedded in our public
+converter/source payload. They are fetched into the user's private local cache.
+No original game is downloaded. Upstream license files retained in archives
+stay alongside the extracted tools. zstandard's bundled license notices are
+included with the Windows converter runtime notices.
+
+BANNERTOOL IMAGE TEMPLATE LICENSE
+Copyright (C) 2015-2017 Steveice10
+Copyright (C) 2024-2026 carstene1ns
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
+of the Software, and to permit persons to whom the Software is furnished to
+do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

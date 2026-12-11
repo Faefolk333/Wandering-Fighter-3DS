@@ -1,0 +1,18 @@
+The MIT license covers only this project's own port implementation, converter
+software and website code. It does NOT license:
+
+- The original Wandering Fighter PC game or data extracted/generated from it.
+- Original music, graphics, dialogue, scene instructions or collision masks.
+- The owner-supplied logo, screenshots, icon, Blender model or packed banner.
+- Nintendo trademarks, system software, firmware or keys.
+- External tools, libraries, fonts or SoundFonts and their individual licenses.
+
+The source export omits playable game data and includes only explicitly listed
+HOME Menu branding exceptions. Website screenshots are presentation materials,
+not an asset bank. No general reuse license is asserted for those materials.
+
+Possession of a game copy and a checksum gate do not establish permission to
+redistribute the game or settle all rights associated with a public port.
+Review original-game/branding permissions and dependency terms before publishing.
+Personal CIA/3DSX output contains converted game data and must not be uploaded
+as a source/converter release artifact.

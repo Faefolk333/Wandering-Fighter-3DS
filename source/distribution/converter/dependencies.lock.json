@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "id": "windows-auto-v1",
+  "packages": [
+    {
+      "id": "3ds-zlib",
+      "url": "https://downloads.devkitpro.org/packages/3ds-zlib-1.3.1-1-any.pkg.tar.zst",
+      "sha256": "c3be375285e6656996b939d7d9c31d34641642c0ce7d50b041568e5ac022c644",
+      "bytes": 113713,
+      "kind": "tar.zst",
+      "target": "sdk",
+      "prefix": "opt/devkitpro/"
+    },
+    {
+      "id": "devkitarm-crtls",
+      "url": "https://downloads.devkitpro.org/packages/devkitarm-crtls-1.2.6-1-any.pkg.tar.zst",
+      "sha256": "65faf10f62c219a1a8a3a182b0c4c56da7992599035ea32b3d79e39e79f964bb",
+      "bytes": 20799,
+      "kind": "tar.zst",
+      "target": "sdk",
+      "prefix": "opt/devkitpro/"
+    },
+    {
+      "id": "devkitarm-newlib",
+      "url": "https://downloads.devkitpro.org/packages/devkitarm-newlib-4.6.0.20260123-5-any.pkg.tar.zst",
+      "sha256": "d314c644c143bd5b104bd82cdc27602f6449cf907cb9c37ccfb8c0707182f89d",
+      "bytes": 1712846,
+      "kind": "tar.zst",
+      "target": "sdk",
+      "prefix": "opt/devkitpro/"
+    },
+    {
+      "id": "devkitarm-rules",
+      "url": "https://downloads.devkitpro.org/packages/devkitarm-rules-1.6.0-4-any.pkg.tar.zst",
+      "sha256": "35023b2b5f07a2dcfb600063854c712206341fb5df3ffbaf8ff825d3cbc15fcc",
+      "bytes": 7834,
+      "kind": "tar.zst",
+      "target": "sdk",
+      "prefix": "opt/devkitpro/"
+    },
+    {
+      "id": "libctru",
+      "url": "https://downloads.devkitpro.org/packages/libctru-2.7.0-1-any.pkg.tar.zst",
+      "sha256": "6bdf9734dbaea38f457d037793f9c39d8e778ac3b3c5904c583c8e2b96bada2d",
+      "bytes": 1751778,
+      "kind": "tar.zst",
+      "target": "sdk",
+      "prefix": "opt/devkitpro/"
+    },
+    {
+      "id": "3dstools",
+      "url": "https://downloads.devkitpro.org/packages/windows/x86_64/3dstools-1.3.1-3-x86_64.pkg.tar.zst",
+      "sha256": "cdbfcaab36889442483a864b64a2d08be493a3e3e7432e158c0580b3e817f7d8",
+      "bytes": 410392,
+      "kind": "tar.zst",
+      "target": "sdk",
+      "prefix": "opt/devkitpro/"
+    },
+    {
+      "id": "devkitarm-binutils",
+      "url": "https://downloads.devkitpro.org/packages/windows/x86_64/devkitarm-binutils-2.46.0-1-x86_64.pkg.tar.zst",
+      "sha256": "d19277f5ae8d7967fdef316faa6129fde44053a3fdf2057890148398d167e966",
+      "bytes": 4457601,
+      "kind": "tar.zst",
+      "target": "sdk",
+      "prefix": "opt/devkitpro/"
+    },
+    {
+      "id": "devkitarm-gcc",
+      "url": "https://downloads.devkitpro.org/packages/windows/x86_64/devkitarm-gcc-16.1.0-1-x86_64.pkg.tar.zst",
+      "sha256": "e88fd817412cd026fa50bf92ad40db04e03aed0253bd9f3bca77e28a86db0f6b",
+      "bytes": 87000286,
+      "kind": "tar.zst",
+      "target": "sdk",
+      "prefix": "opt/devkitpro/"
+    },
+    {
+      "id": "dotnet",
+      "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.116/dotnet-sdk-10.0.116-win-x64.zip",
+      "sha512": "30f0bcc16d8652bf324d8012a868decf11a1f43da9992568d6d9b362ddc65c3b1bd3ed5f91756d94c85078ee49103ee6f7054fe90c9d961cb6c2e3c5ee8e3fdf",
+      "kind": "zip",
+      "target": "dotnet",
+      "entry": "dotnet.exe"
+    },
+    {
+      "id": "nebula",
+      "url": "https://codeload.github.com/AITYunivers/NebulaFD/tar.gz/c011feb0cb77187c17b1fd0d33d275edb083f7a6",
+      "sha256": "732e88498a25929a52a00a25a4c076917579292a8331739ffbc89eec243c5101",
+      "bytes": 2082127,
+      "kind": "tar.gz",
+      "target": "nebula",
+      "prefix": "auto"
+    },
+    {
+      "id": "makerom",
+      "url": "https://github.com/3DSGuy/Project_CTR/releases/download/makerom-v0.18.4/makerom-v0.18.4-win_x86_64.zip",
+      "sha256": "d743507dc66d4c6f8efcce05ff8f5f47163a60e54e0e0c57fa12ec2f54acdf2f",
+      "bytes": 240069,
+      "kind": "zip",
+      "target": "makerom",
+      "prefix": ""
+    },
+    {
+      "id": "fluid",
+      "url": "https://github.com/FluidSynth/fluidsynth/releases/download/v2.6.1/fluidsynth-v2.6.1-win10-x64-cpp11.zip",
+      "sha256": "fab7a2e4b85675b66970f97a39bbc239729c5e0f237198b5922a6a73cbc8677c",
+      "bytes": 2727529,
+      "kind": "zip",
+      "target": "fluid",
+      "prefix": ""
+    },
+    {
+      "id": "soundfont",
+      "url": "https://raw.githubusercontent.com/mrbumpy409/GeneralUser-GS/684543d5e5efaef08d02be50dcda8d552478fa60/GeneralUser-GS.sf2",
+      "sha256": "9575028c7a1f589f5770fccc8cff2734566af40cd26ed836944e9a5152688cfe",
+      "bytes": 32319396,
+      "kind": "file",
+      "target": "soundfont",
+      "prefix": ""
+    }
+  ]
+}

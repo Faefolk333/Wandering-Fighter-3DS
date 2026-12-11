@@ -1,0 +1,61 @@
+Wandering Fighter Converter - public release 0.2.12
+
+1. Open WanderingFighterConverter.exe.
+2. Choose your original English Wandering fighter.exe (7,169,005 bytes).
+3. Click Build for 3DS. No dependency paths or installers to configure.
+4. Wait for Finished in the same window, then click Open folder.
+
+Results go into a NEW dated Wandering-Fighter folder on your Desktop.
+Progress, errors and completion appear inside the converter, without result
+popups. Show details expands the technical log. Leave the app open during a
+build. Your selected EXE is read and checksum-checked, never run or uploaded.
+
+FIRST BUILD
+Internet access and several GB of free space are required. The converter
+includes Python, Pillow, NumPy and zstandard. It automatically downloads any
+missing portable build tools from pinned upstream URLs, checks their hashes
+and unpacks them without administrator rights or system installation:
+.NET SDK 10.0.116, NebulaFD commit c011feb0cb77187c17b1fd0d33d275edb083f7a6,
+devkitARM GCC16.1/libctru2.7/zlib/3dstools, makerom0.18.4,
+FluidSynth2.6.1 and GeneralUserGS2.0.3. See dependencies.lock.json in source.
+Installed compatible local tools may be reused. No MSYS/make setup is needed.
+Existing Windows fonts are used; optional missing faces use local fallbacks.
+
+Tools, verified downloads and personal results are cached under:
+%LOCALAPPDATA%/WanderingFighterConverter/
+Next runs reuse verified downloads and results. A changed source, banner,
+font or relevant tool invalidates the personal result cache automatically.
+The original game EXE must still be supplied and validated on every build.
+Only your own local generated results are cached; no game data is downloaded.
+
+If a download fails, its error stays in the window. Check your connection
+and click Retry. Verified downloads survive a retry; unfinished downloads
+are discarded. Upstream availability is outside this tool's control.
+NuGet dependencies are restored by the first extractor build automatically.
+No game data is uploaded by any conversion step.
+
+OUTPUT
+Personal CIA, 3DSX, verification.json, build.log and phase timings.
+The first full conversion retains private-work for diagnosis. A verified
+repeat copies checked final files from the private local cache instead.
+Keep ALL generated CIA/3DSX, extracted data, music and personal cache PRIVATE.
+Do not upload them to GitHub. Only share the converter/source packages.
+
+TESTING
+Use a homebrew-enabled New Nintendo 3DS. Back up SD:/3ds/wandering-fighter
+before testing. All builds share those save paths. The title ID is provisional
+000400000f7a5100. The CIA is homebrew, not Nintendo-signed.
+Test New Game -> map -> AREA1, controls, sound, touch/pause wake and
+save/exit/relaunch/Continue on hardware. Check the flat HOME Menu image banner
+stays front-facing. PC packaging checks cannot prove hardware behavior.
+
+Music is synthesized from your original MIDI tracks to mono PCM8 at 8000Hz.
+Its timbre can differ from PC playback and the earlier hand-rendered WAV set.
+No hand-rendered music, Windows fonts or original game is bundled.
+
+RELEASE 0.2.12
+The project owner has confirmed the HOME/resume fix on New 3DS hardware.
+This does not certify every area, route or console configuration. Report
+issues with your console model, area and reproduction steps on GitHub.
+https://github.com/Faefolk333/Wandering-Fighter-3DS/issues
+Licensing details are in LICENSE-SCOPE.txt and THIRD-PARTY-NOTICES.txt.
