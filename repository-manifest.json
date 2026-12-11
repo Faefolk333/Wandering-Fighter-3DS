@@ -925,6 +925,10 @@
     "THIRD-PARTY-NOTICES.txt": {
       "bytes": 4109,
       "sha256": "5d22a2dc5e35c13176e6840d9e0ee5406530b7e041650b62fa0d0bc558e36a35"
+    },
+    ".gitattributes": {
+      "bytes": 78,
+      "sha256": "bd7b1a73e343e840441357bf103982eba420f7008ae3b2319b841c0cb0957699"
     }
   }
 }
