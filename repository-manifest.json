@@ -39,12 +39,12 @@
       "sha256": "64e22cd6a8149026fc9188c3e3c1c05e20ec2730b5bf7a85a826392007d378d7"
     },
     "docs/index.html": {
-      "bytes": 8250,
-      "sha256": "744ce658a2312607da71071a6b119a12746d3cb992fb3e1fd8b2cd578c12f5d8"
+      "bytes": 8372,
+      "sha256": "3b45b8fc9225b98cffb8fdc57e27686ee594c2e6d43ae8d767201c558f61f13b"
     },
     "docs/style.css": {
-      "bytes": 7150,
-      "sha256": "2b2a0c20d40d20feaad159b7d1aa7aba40f1d27f58c19c6bf362f24a714849e0"
+      "bytes": 7505,
+      "sha256": "268f84ef75787ff82218abf1105406bac88cfde2d9c06d2a983fb0374f7c9f46"
     },
     "LICENSE": {
       "bytes": 1096,
